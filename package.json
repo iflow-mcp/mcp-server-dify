@@ -1,5 +1,5 @@
 {
-  "name": "@modelcontextprotocol/server-dify",
+  "name": "@iflow-mcp/mcp-server-dify",
   "version": "0.1.0",
   "description": "MCP server for interacting with Dify AI",
   "license": "MIT",
